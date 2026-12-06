@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a3d38">
+<title>Pallanguzhi – play the Tamil seed game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@500;800&family=Hind+Madurai:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="cv" aria-label="Pallanguzhi board"></canvas>
+
+<div class="top"><div class="brand">பல்லாங்குழி</div>
+  <div class="icons"><button id="bLang" aria-label="Language">தமிழ்</button><button id="bSnd" aria-label="Sound">🔊</button></div></div>
+
+<section id="hero">
+  <h1 lang="ta"><span>பல்லாங்குழி</span></h1>
+  <div class="sub">PALLANGUZHI</div>
+  <p class="tag" data-t="tag"></p>
+  <div class="group" id="gMood"><b data-t="mood"></b></div>
+  <div class="group" id="gSeed"><b data-t="seeds"></b></div>
+  <div id="cta"><button class="cta" id="bPlay" data-t="play"></button><button id="bFr" data-t="friend"></button><button id="bHow" data-t="how"></button></div>
+  <div id="rec"></div>
+</section>
+
+<section id="hud" class="hide"><div id="st"></div><div id="say"></div></section>
+<div id="bar" class="hide"><button id="bMenu" data-t="menu"></button><button id="bSpd"></button><button id="bHow2" data-t="how"></button><button id="bRe" data-t="again"></button></div>
+
+<div id="how" class="scrim hide"><div class="card" role="dialog" aria-modal="true"><h2 data-t="how"></h2><p data-t="rules"></p><button class="on" id="bClose" data-t="close"></button></div></div>
+<div id="fr" class="scrim hide"><div class="card" role="dialog" aria-modal="true"><h2 data-t="friend"></h2>
+  <div id="frA" class="group"><button class="cta" id="bCreate" data-t="create"></button><button class="cta" id="bConn" data-t="connect"></button></div>
+  <div id="frC" class="hide"><p data-t="shareCode"></p><div id="codeV"></div><div class="group"><button id="bCopy" data-t="copy"></button></div></div>
+  <div id="frJ" class="hide"><p data-t="enterCode"></p><div class="group"><input id="code" maxlength="5" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Code"><button class="on" id="bJoin" data-t="join"></button></div></div>
+  <p id="frMsg"></p><button id="bFrBack" data-t="back"></button></div></div>
+<div id="res" class="scrim hide"><div class="card" role="dialog" aria-modal="true"><h2 id="rt"></h2>
+  <div class="score"><div><span id="rs0">0</span><small data-t="you"></small></div><div><span id="rs1">0</span><small id="rl1" data-t="paatti"></small></div></div>
+  <button class="cta" id="bAgain" data-t="again"></button> <button id="bMenu2" data-t="menu"></button></div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
